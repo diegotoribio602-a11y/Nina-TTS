@@ -1,0 +1,7 @@
+{
+  "versionCode": 31,
+  "versionName": "1.0",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.apk",
+  "sha256": "83c2724bcc5f0c12fb28c5c3a904dd13113c2b87147723523449b7d871c51473",
+  "novedades": "Nina TTS 1.0: primera versión propia, basada en Vocalizer X2 2.0.8. Voces desde nuestro GitHub, lectura de emoji activada, números dígito por dígito, lectura de signos de puntuación (con interruptor) y voz de respaldo (Paulina)."
+}
