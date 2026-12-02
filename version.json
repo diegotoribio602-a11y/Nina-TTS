@@ -3,5 +3,117 @@
   "versionName": "1.0.6",
   "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.6.apk",
   "sha256": "238d1b99d2f72d3aab26a6384892229cca807c799965ea42a26fa45fa22f0234",
-  "novedades": "Nina TTS Vocalizer 1.0.6 (prueba 2 de 4): restaura solo los valores por voz en los deslizadores al abrir; lo demás sigue igual que 1.0.5. Si abre, los valores por voz son seguros."
+  "novedades": "Nina TTS Vocalizer 1.0.6 (prueba 2 de 4): restaura solo los valores por voz en los deslizadores al abrir; lo demás sigue igual que 1.0.5. Si abre, los valores por voz son seguros.",
+  "voces_compact": [
+    {
+      "nombre": "Diego",
+      "locale": "es-AR",
+      "pais": "ARG",
+      "calidad": "Compact",
+      "archivo": "nina-tts-diego-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-diego-compact.zip",
+      "size_bytes": 5750017,
+      "megas": 6,
+      "sha256": "9d40c75a0645aa764c5913c6ab1d5b7b14380f45fdfe0a9f8dd16980b3fc94bf"
+    },
+    {
+      "nombre": "Carlos",
+      "locale": "es-CO",
+      "pais": "COL",
+      "calidad": "Compact",
+      "archivo": "nina-tts-carlos-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-carlos-compact.zip",
+      "size_bytes": 5853162,
+      "megas": 6,
+      "sha256": "ca15f2c74ab5a40ee7581497c77c0fa4ef3d18fc984949e051180c10dbf01125"
+    },
+    {
+      "nombre": "Soledad",
+      "locale": "es-CO",
+      "pais": "COL",
+      "calidad": "Compact",
+      "archivo": "nina-tts-soledad-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-soledad-compact.zip",
+      "size_bytes": 5726283,
+      "megas": 6,
+      "sha256": "864f0b739d50edb598f72c853efc708332c5ac0ee1f399001f8efb815c77747a"
+    },
+    {
+      "nombre": "Jorge",
+      "locale": "es-ES",
+      "pais": "ESP",
+      "calidad": "Compact",
+      "archivo": "nina-tts-jorge-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-jorge-compact.zip",
+      "size_bytes": 18403516,
+      "megas": 18,
+      "sha256": "4836fdf45ac9c9f2b4eca5bdf8dcba3c80603c55f63667aeb8b874818f9a3bc1"
+    },
+    {
+      "nombre": "Marisol",
+      "locale": "es-ES",
+      "pais": "ESP",
+      "calidad": "Compact",
+      "archivo": "nina-tts-marisol-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-marisol-compact.zip",
+      "size_bytes": 18373524,
+      "megas": 18,
+      "sha256": "2a12e0cb2899bcc2cec53f810059922362926fcb189de6d122f348b50527f0c1"
+    },
+    {
+      "nombre": "Mónica",
+      "locale": "es-ES",
+      "pais": "ESP",
+      "calidad": "Compact",
+      "archivo": "nina-tts-monica-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-monica-compact.zip",
+      "size_bytes": 18595788,
+      "megas": 18,
+      "sha256": "9cf477f47ec36b7ae635e17c3780212cd218a17363d6ea5c7d8b6d8078fbf3ac"
+    },
+    {
+      "nombre": "Angélica",
+      "locale": "es-MX",
+      "pais": "MEX",
+      "calidad": "Compact",
+      "archivo": "nina-tts-angelica-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-angelica-compact.zip",
+      "size_bytes": 15139879,
+      "megas": 15,
+      "sha256": "774b41fb2dd08d6f3f7d052244b35d4f39e7d61a94a6fc6e1ee6b753905f3734"
+    },
+    {
+      "nombre": "Juan",
+      "locale": "es-MX",
+      "pais": "MEX",
+      "calidad": "Compact",
+      "archivo": "nina-tts-juan-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-juan-compact.zip",
+      "size_bytes": 15226838,
+      "megas": 15,
+      "sha256": "0704fd670de5da482235d0cb9e0b4aac808026d4bd0c23da6f81cf69f66c839a"
+    },
+    {
+      "nombre": "Paulina",
+      "locale": "es-MX",
+      "pais": "MEX",
+      "calidad": "Compact",
+      "archivo": "nina-tts-paulina-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-paulina-compact.zip",
+      "size_bytes": 15488983,
+      "megas": 15,
+      "sha256": "116a56a3aa688e6e15bb8a960a6195cf293abfc6ce0604d97623e9d7cef48ee7"
+    },
+    {
+      "nombre": "Francisca",
+      "locale": "es-CL",
+      "pais": "CHL",
+      "calidad": "Compact",
+      "archivo": "nina-tts-francisca-compact.zip",
+      "url": "https://github.com/diegotoribio602-a11y/Nina-TTS/releases/download/voces-compact-1.0/nina-tts-francisca-compact.zip",
+      "size_bytes": 9360583,
+      "megas": 9,
+      "sha256": "3aa0f8fba003075a8d0bb51cbd92bb76a79f3c6c52c113d3184978897f414bf5"
+    }
+  ]
 }
