@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "1.0.3",
-  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.3.apk",
-  "sha256": "dc98708c74794b0bea7196352e22b20236e480c184daad14a204672f544b1717",
-  "novedades": "Nina TTS Vocalizer 1.0.3: nuevo nombre; la voz anuncia su nombre al cambiarla; favoritas sin limite; probar todas las voces de una vez; leer portapapeles solo con audifonos; cada voz guarda su propia velocidad, volumen y tono. Exportar e importar diccionario ya estaban en LecturaActivity."
+  "versionCode": 35,
+  "versionName": "1.0.4",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.4.apk",
+  "sha256": "1dcd9c722c1b713210c73ce5229260ffa1dfd9f672e8d54c3453806912c48449",
+  "novedades": "Nina TTS Vocalizer 1.0.4 (prueba): revierte solo el codigo de inicio de 1.0.3 para aislar el fallo que la cierra al abrirla; corrige el aviso de favoritas y un valor sin inicializar. Sin las filas nuevas ni la seccion Favoritas por ahora."
 }
