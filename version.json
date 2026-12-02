@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.2",
-  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.2.apk",
-  "sha256": "11781d18d1ca5106b80bf7501754bacf23487747a1644bef158ee150f62c9f16",
-  "novedades": "Nina TTS 1.0.2: se arregló el error que cerraba la aplicación al escuchar una muestra, se quitó el texto de bienvenida del principio y el texto de El proyecto ahora dice que es un proyecto propio de Nina y Diego. Voces desde nuestro GitHub, lectura de emoji activada, números dígito por dígito, lectura de signos de puntuación (con interruptor) y voz de respaldo (Paulina)."
+  "versionCode": 34,
+  "versionName": "1.0.3",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.3.apk",
+  "sha256": "dc98708c74794b0bea7196352e22b20236e480c184daad14a204672f544b1717",
+  "novedades": "Nina TTS Vocalizer 1.0.3: nuevo nombre; la voz anuncia su nombre al cambiarla; favoritas sin limite; probar todas las voces de una vez; leer portapapeles solo con audifonos; cada voz guarda su propia velocidad, volumen y tono. Exportar e importar diccionario ya estaban en LecturaActivity."
 }
