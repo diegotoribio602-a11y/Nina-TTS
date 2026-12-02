@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "2.0",
-  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-2.0.apk",
-  "sha256": "88da21af586344d604c42a283b74f5b746e1bc3326e851f7cdcee76cfd9b673e",
-  "novedades": "Nina TTS 2.0: ahora los tres motores en una sola aplicación — Vocalizer (12 voces), Ivona (Penélope y Conchita) y Marta, en tres secciones. Se instala sobre la 1.0.2 y se quedan las 12 voces de Vocalizer; solo hay que descargar Penélope, Conchita y Marta. Mejora con inteligencia artificial de Marta incluida. Voces desde nuestro GitHub, lectura de emoji activada, números dígito por dígito, lectura de signos de puntuación (con interruptor) y voz de respaldo (Paulina)."
+  "versionCode": 33,
+  "versionName": "1.0.2",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.2.apk",
+  "sha256": "11781d18d1ca5106b80bf7501754bacf23487747a1644bef158ee150f62c9f16",
+  "novedades": "Nina TTS 1.0.2: se arregló el error que cerraba la aplicación al escuchar una muestra, se quitó el texto de bienvenida del principio y el texto de El proyecto ahora dice que es un proyecto propio de Nina y Diego. Voces desde nuestro GitHub, lectura de emoji activada, números dígito por dígito, lectura de signos de puntuación (con interruptor) y voz de respaldo (Paulina)."
 }
