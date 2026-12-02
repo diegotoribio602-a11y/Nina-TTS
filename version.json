@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.4",
-  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.4.apk",
-  "sha256": "1dcd9c722c1b713210c73ce5229260ffa1dfd9f672e8d54c3453806912c48449",
-  "novedades": "Nina TTS Vocalizer 1.0.4 (prueba): revierte solo el codigo de inicio de 1.0.3 para aislar el fallo que la cierra al abrirla; corrige el aviso de favoritas y un valor sin inicializar. Sin las filas nuevas ni la seccion Favoritas por ahora."
+  "versionCode": 36,
+  "versionName": "1.0.5",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.5.apk",
+  "sha256": "a87228cf1ab505449f56d6aa836cee1d46d189009b9c31a03c5d97aeb84b7138",
+  "novedades": "Nina TTS Vocalizer 1.0.5 (prueba 1 de 4): restaura solo la seccion Favoritas al abrir; lo demas sigue igual que 1.0.4. Si abre, Favoritas es segura."
 }
