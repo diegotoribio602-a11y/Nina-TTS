@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0.8",
-  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.8.apk",
-  "sha256": "9c2101b2bd5228581eaa6498cf6c1bd898dcbdc55b749ae9c76b96e8adf184f3",
-  "novedades": "Nina TTS Vocalizer 1.0.8: ahora al tocar una voz favorita sí se cambia la voz que se usa (antes se quedaba la voz anterior), y al usar \"Probar todas las voces\" cada voz descargada lee la frase de ejemplo con su propia voz, una tras otra (antes solo la leía la voz que estaba en uso). Lo demás sigue igual que 1.0.7.",
+  "versionCode": 40,
+  "versionName": "1.0.9",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.9.apk",
+  "sha256": "d897e6513dad038d082d462e489d81aca47c026cf1518de55a9be981bfa4831b",
+  "novedades": "Nina TTS Vocalizer 1.0.9: ya no se oye \"estado\" antes de cada opción en los ajustes (antes el lector lo repetía delante de casi todas las filas aunque no estuviera escrito). Las filas con interruptor siguen diciendo si están activadas o no. Lo demás sigue igual que 1.0.8.",
   "voces_compact": [
     {
       "nombre": "Diego",
