@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "1.0.7",
-  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.7.apk",
-  "sha256": "2661260f6c2b6e589c032d6152b995464f22626d23b059b2cd9755ef156b3ee6",
-  "novedades": "Nina TTS Vocalizer 1.0.7: corrige la opción de Favoritas (ahora sí aparece Gestionar favoritas en la sección Voces cuando hay voces descargadas), corrige el volumen, la velocidad y el tono para que de verdad se guarden por voz y no cambien todas las voces, y restaura la fila \"Probar todas las voces\" para escuchar la frase de ejemplo con cada voz, una tras otra. Lo demás sigue igual que 1.0.6.",
+  "versionCode": 39,
+  "versionName": "1.0.8",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS/main/apk/Nina-TTS-1.0.8.apk",
+  "sha256": "9c2101b2bd5228581eaa6498cf6c1bd898dcbdc55b749ae9c76b96e8adf184f3",
+  "novedades": "Nina TTS Vocalizer 1.0.8: ahora al tocar una voz favorita sí se cambia la voz que se usa (antes se quedaba la voz anterior), y al usar \"Probar todas las voces\" cada voz descargada lee la frase de ejemplo con su propia voz, una tras otra (antes solo la leía la voz que estaba en uso). Lo demás sigue igual que 1.0.7.",
   "voces_compact": [
     {
       "nombre": "Diego",
